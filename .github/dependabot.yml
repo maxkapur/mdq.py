@@ -4,3 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      # Batch minor and patch updates into single grouped PR
+      minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
