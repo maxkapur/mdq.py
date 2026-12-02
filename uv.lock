@@ -1127,11 +1127,11 @@ wheels = [
 
 [[package]]
 name = "types-pysocks"
-version = "1.7.1.20260518"
+version = "1.7.1.20261122"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/b3/6e/9f03a9eecb77b3c54870818877f00c2120570d6768efcc317522a157b002/types_pysocks-1.7.1.20260518.tar.gz", hash = "sha256:0ef3ae07bff70b2baa21b2ee323a724ceb7b242d13102528c5b495bbf2dc053c", size = 8915, upload-time = "2026-05-18T06:04:36.451Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c7/55/60355d4756e28a773b07e9de4b303f15fdf65d56ab3c65e49a9088cd509d/types_pysocks-1.7.1.20261122.tar.gz", hash = "sha256:38aee1b1b769f6a8ca65cd7ab34c8b26a8e2fe7bfcaf1652a38e8da963ea921e", size = 9134, upload-time = "2026-11-22T08:59:45.798Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d7/c5/eff9e732f267e6fe01a3cc91461804ddb35db3985feebe2711fb97093bd7/types_pysocks-1.7.1.20260518-py3-none-any.whl", hash = "sha256:2adc0bb2f696017ea6a8ed834d3f74d4d8b347b19a0ef25e96e939737f222295", size = 9621, upload-time = "2026-05-18T06:04:35.706Z" },
+    { url = "https://files.pythonhosted.org/packages/63/76/3c84b7770e0f93e4722cef8392ede237d83770eb090601b58741af0089a7/types_pysocks-1.7.1.20261122-py3-none-any.whl", hash = "sha256:b3cf439430e8319f96c17be77314d2e95f9a319ea13fba1b17f77510bdd89171", size = 9683, upload-time = "2026-11-22T08:59:45.105Z" },
 ]
 
 [[package]]
