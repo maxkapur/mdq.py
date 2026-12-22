@@ -1166,11 +1166,11 @@ wheels = [
 
 [[package]]
 name = "types-simplejson"
-version = "4.3.0.20261112"
+version = "4.3.0.20261217"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d7/0e/3c2ac873db7fad9b7f320a8b445b233573b9fd5a4eeaf1aeb9950683eaf7/types_simplejson-4.3.0.20261112.tar.gz", hash = "sha256:33cf64539eaa674b1bd37be591c44b3b583ad5340d46d3b85632850bd76d4d16", size = 11437, upload-time = "2026-11-12T08:54:59.608Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fa/15/77af3912d5818f4d27879f6a5d18067dfec960f09ac132f6a4ffd967ec48/types_simplejson-4.3.0.20261217.tar.gz", hash = "sha256:060613d25398eef58246018dd5b044397fd2362b4726e0febd179a18059a2b76", size = 11563, upload-time = "2026-12-17T07:52:57.965Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cf/64/6bdce38ef9b003db4eca4dcda0fbafef09d505f0d0269077399beffcfd40/types_simplejson-4.3.0.20261112-py3-none-any.whl", hash = "sha256:ef066526755d5d8e82a037d335ad4ef6123c14488d83af63cb0f10d640a288c9", size = 10693, upload-time = "2026-11-12T08:54:58.609Z" },
+    { url = "https://files.pythonhosted.org/packages/6e/20/84eca7819b3a5494af0ce332ec39f05b137b07b7605d1685f40dab17af68/types_simplejson-4.3.0.20261217-py3-none-any.whl", hash = "sha256:6dc6a1049cb5eef2ab16288576a35a595328467fc7744082da66b9ef11203616", size = 10756, upload-time = "2026-12-17T07:52:57.277Z" },
 ]
 
 [[package]]
